@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/5b9ed3757fb049ad8d046f6f459a2a4e/artifacts
+end_time: 1763962998128
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5b9ed3757fb049ad8d046f6f459a2a4e
+run_name: honorable-ant-767
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763962997900
+status: 3
+tags: []
+user_id: adi

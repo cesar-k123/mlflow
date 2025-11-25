@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/home/Documents/mlflow/mlruns/360166445315759052/a9342421235446378b428bfd3f2d2b1b/artifacts
+end_time: 1763963773243
+entry_point_name: ''
+experiment_id: '360166445315759052'
+lifecycle_stage: active
+run_id: a9342421235446378b428bfd3f2d2b1b
+run_name: secretive-foal-441
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763963772984
+status: 3
+tags: []
+user_id: adi

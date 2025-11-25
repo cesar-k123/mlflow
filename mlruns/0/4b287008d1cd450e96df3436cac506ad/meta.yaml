@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/4b287008d1cd450e96df3436cac506ad/artifacts
+end_time: 1763962940129
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4b287008d1cd450e96df3436cac506ad
+run_name: unleashed-vole-178
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763962939904
+status: 4
+tags: []
+user_id: adi

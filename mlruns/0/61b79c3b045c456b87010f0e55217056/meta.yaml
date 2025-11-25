@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/61b79c3b045c456b87010f0e55217056/artifacts
+end_time: 1763963335274
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 61b79c3b045c456b87010f0e55217056
+run_name: bustling-quail-461
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763963335027
+status: 3
+tags: []
+user_id: adi

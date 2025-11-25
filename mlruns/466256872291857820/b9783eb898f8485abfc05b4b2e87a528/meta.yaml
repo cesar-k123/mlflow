@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/home/Documents/mlflow/mlruns/466256872291857820/b9783eb898f8485abfc05b4b2e87a528/artifacts
+end_time: 1764012854456
+entry_point_name: ''
+experiment_id: '466256872291857820'
+lifecycle_stage: active
+run_id: b9783eb898f8485abfc05b4b2e87a528
+run_name: capricious-seal-723
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764012850836
+status: 3
+tags: []
+user_id: adi

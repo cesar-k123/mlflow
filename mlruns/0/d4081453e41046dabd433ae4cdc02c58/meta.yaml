@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d4081453e41046dabd433ae4cdc02c58/artifacts
+end_time: 1764008164131
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d4081453e41046dabd433ae4cdc02c58
+run_name: angry-frog-955
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764008161259
+status: 3
+tags: []
+user_id: adi

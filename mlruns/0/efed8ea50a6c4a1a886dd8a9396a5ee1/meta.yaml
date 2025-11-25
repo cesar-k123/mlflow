@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/efed8ea50a6c4a1a886dd8a9396a5ee1/artifacts
+end_time: 1764007749030
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: efed8ea50a6c4a1a886dd8a9396a5ee1
+run_name: adaptable-dove-935
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764007746815
+status: 3
+tags: []
+user_id: adi

@@ -1,0 +1,13 @@
+name: dataset-validator
+
+conda_env: conda_env.yml
+
+entry_points:
+    validate:
+        description: "Validate a dataset against a schema and emit a report"
+        parameters:
+            log: {type: bool, default: true}
+            max_errors: {type: int, default: 1, description: "Maximum number of errors to report"}
+            file_name: path
+        command: "python -u validate.py {log} {max_errors} {file_name}"
+         

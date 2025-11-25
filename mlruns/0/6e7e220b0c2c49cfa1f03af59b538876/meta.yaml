@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/6e7e220b0c2c49cfa1f03af59b538876/artifacts
+end_time: 1763962929387
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6e7e220b0c2c49cfa1f03af59b538876
+run_name: blushing-crane-576
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763962929196
+status: 4
+tags: []
+user_id: adi

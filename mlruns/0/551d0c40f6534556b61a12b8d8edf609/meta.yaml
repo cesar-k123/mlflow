@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/551d0c40f6534556b61a12b8d8edf609/artifacts
+end_time: 1763963203517
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 551d0c40f6534556b61a12b8d8edf609
+run_name: stylish-hawk-276
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763963203281
+status: 4
+tags: []
+user_id: adi

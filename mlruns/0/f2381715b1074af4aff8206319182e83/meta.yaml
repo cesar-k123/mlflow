@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/f2381715b1074af4aff8206319182e83/artifacts
+end_time: 1764007639068
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f2381715b1074af4aff8206319182e83
+run_name: blushing-flea-731
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764007636984
+status: 3
+tags: []
+user_id: adi

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/38a902f133654b039831095244d140ab/artifacts
+end_time: 1764007477550
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 38a902f133654b039831095244d140ab
+run_name: unleashed-worm-306
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764007455542
+status: 3
+tags: []
+user_id: adi

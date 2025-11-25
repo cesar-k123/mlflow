@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/e4fb4b634bf04a6ebd736b49efc9dabd/artifacts
+end_time: 1764007498559
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e4fb4b634bf04a6ebd736b49efc9dabd
+run_name: indecisive-crow-288
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764007496354
+status: 3
+tags: []
+user_id: adi

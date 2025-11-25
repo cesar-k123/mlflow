@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d8a665212cce4c878aba4128f14b0947/artifacts
+end_time: 1764008183018
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d8a665212cce4c878aba4128f14b0947
+run_name: youthful-shoat-341
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764008180874
+status: 3
+tags: []
+user_id: adi

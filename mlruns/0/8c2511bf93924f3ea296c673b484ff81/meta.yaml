@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/8c2511bf93924f3ea296c673b484ff81/artifacts
+end_time: 1763963491350
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8c2511bf93924f3ea296c673b484ff81
+run_name: victorious-flea-217
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763963491082
+status: 3
+tags: []
+user_id: adi
